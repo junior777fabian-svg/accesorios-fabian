@@ -1,0 +1,14 @@
+# Dependencias y compilación
+node_modules/
+dist/
+.vercel/
+
+# Variables de entorno y archivos locales
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Archivo interno de instrucciones iniciales
+prompt_aut_nomo_cat_logo_accesorios_fabian.md
