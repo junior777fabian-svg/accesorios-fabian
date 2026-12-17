@@ -42,7 +42,7 @@ export default function handler(req, res) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeHtml(description)}" />
-    <meta property="og:type" content="product" />
+    <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Accesorios Fabian" />
     <meta property="og:locale" content="es_PE" />
     <meta property="og:title" content="${escapeHtml(title)}" />
@@ -50,6 +50,8 @@ export default function handler(req, res) {
     <meta property="og:image" content="${escapeHtml(ogImage)}" />
     <meta property="og:image:secure_url" content="${escapeHtml(ogImage)}" />
     <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="720" />
+    <meta property="og:image:height" content="720" />
     <meta property="og:image:alt" content="${escapeHtml(title)}" />
     <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
     <meta name="twitter:card" content="summary_large_image" />
