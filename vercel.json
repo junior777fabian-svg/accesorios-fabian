@@ -1,7 +1,11 @@
 {
   "rewrites": [
     {
-      "source": "/((?!assets/|relojes/|.*\\..*).*)",
+      "source": "/r/:id",
+      "destination": "/api/ref?id=:id"
+    },
+    {
+      "source": "/((?!api/|r/|assets/|relojes/|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]

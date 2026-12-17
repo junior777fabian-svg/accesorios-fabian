@@ -4,6 +4,7 @@ import { formatPrice } from '../data/products.js'
 
 export default function ProductCard({ product }) {
   const to = `/reloj/${product.id}`
+  const colorCount = Array.isArray(product.imageColors) ? product.imageColors.length : 1
   return (
     <article className="group flex flex-col">
       <Link
@@ -15,6 +16,11 @@ export default function ProductCard({ product }) {
         {product.badge && (
           <span className="absolute left-2.5 top-2.5 bg-ink/90 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.18em] text-pearl shadow-sm backdrop-blur">
             {product.badge}
+          </span>
+        )}
+        {colorCount > 1 && (
+          <span className="absolute bottom-2.5 right-2.5 rounded-full border border-black/10 bg-white/95 px-2.5 py-0.5 text-[10px] font-medium text-pearl-dim shadow-sm">
+            {colorCount} colores
           </span>
         )}
       </Link>
@@ -33,7 +39,7 @@ export default function ProductCard({ product }) {
           to={to}
           className="mt-2.5 inline-block border-b border-pearl-deep/60 pb-0.5 text-[11px] font-medium uppercase tracking-[0.22em] text-pearl transition hover:border-pearl-deep hover:text-pearl-deep"
         >
-          Elegir cantidad
+          Elegir modelo
         </Link>
       </div>
     </article>

@@ -12,6 +12,7 @@ export const products = [
     "price": 111,
     "oldPrice": 157,
     "badge": "Más vendido",
+    "color": "Oro Rosa / Cuero Marrón",
     "highlights": [
       "Caja oro rosa",
       "Correa de cuero",
@@ -19,10 +20,10 @@ export const products = [
     ],
     "description": "Caja de líneas octogonales en acabado oro rosa con esfera negra texturizada y correa de cuero marrón. Una pieza de presencia elegante para el día a día y para ocasiones especiales.",
     "images": [
-      "/relojes/poedagar/613-oro-rosa-1.png",
-      "/relojes/poedagar/613-oro-rosa-2.png",
+      "/relojes/poedagar/613-oro-rosa-1.jpg",
+      "/relojes/poedagar/613-oro-rosa-2.jpg",
       "/relojes/poedagar/613-oro-rosa-3.jpg",
-      "/relojes/poedagar/613-oro-rosa-4.png"
+      "/relojes/poedagar/613-oro-rosa-4.jpg"
     ],
     "specs": {
       "Marca": "Poedagar",
@@ -41,6 +42,7 @@ export const products = [
     "price": 113,
     "oldPrice": 156,
     "badge": "Nuevo",
+    "color": "Plata / Esfera Gris Azulada",
     "highlights": [
       "Bisel escarchado",
       "Brazalete de acero",
@@ -48,9 +50,9 @@ export const products = [
     ],
     "description": "Brazalete de acero y bisel con textura escarchada que captura la luz. Esfera gris azulada con líneas horizontales y un aire sobrio y moderno.",
     "images": [
-      "/relojes/poedagar/613-acero-1.png",
-      "/relojes/poedagar/613-acero-2.png",
-      "/relojes/poedagar/613-acero-3.png"
+      "/relojes/poedagar/613-acero-1.jpg",
+      "/relojes/poedagar/613-acero-2.jpg",
+      "/relojes/poedagar/613-acero-3.jpg"
     ],
     "specs": {
       "Marca": "Poedagar",
@@ -69,6 +71,12 @@ export const products = [
     "price": 115,
     "oldPrice": 155,
     "badge": "Destacado",
+    "imageColors": [
+      "Negro",
+      "Azul",
+      "Verde",
+      "Blanco"
+    ],
     "highlights": [
       "Cristal mineral",
       "Brazalete integrado",
@@ -98,6 +106,12 @@ export const products = [
     "price": 119,
     "oldPrice": 151,
     "badge": "Nuevo",
+    "imageColors": [
+      "Verde",
+      "Azul",
+      "Gris",
+      "Dorado"
+    ],
     "highlights": [
       "Esfera texturizada",
       "Manecillas luminosas",
@@ -126,6 +140,12 @@ export const products = [
     "name": "Poedagar Saphir S1 688",
     "price": 111,
     "oldPrice": 151,
+    "imageColors": [
+      "Plata / Negro",
+      "Plata / Azul",
+      "Negro Total",
+      "Dorado / Azul"
+    ],
     "highlights": [
       "Perfil delgado",
       "Calendario",
@@ -155,6 +175,12 @@ export const products = [
     "price": 111,
     "oldPrice": 153,
     "badge": "Más vendido",
+    "imageColors": [
+      "Negro / Plata",
+      "Negro Total",
+      "Plata",
+      "Dorado"
+    ],
     "highlights": [
       "Acabado oscuro",
       "Fechador",
@@ -183,6 +209,11 @@ export const products = [
     "name": "Poedagar Celestis 1418",
     "price": 116,
     "oldPrice": 156,
+    "imageColors": [
+      "Plata",
+      "Negro",
+      "Plata y Dorado"
+    ],
     "highlights": [
       "Detalles dorados",
       "Cristal reforzado",
@@ -191,7 +222,6 @@ export const products = [
     "description": "Combinación distinguida de tonos acero y dorado con esfera trabajada al detalle para eventos y reuniones.",
     "images": [
       "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/poedagar1418_2.png?v=1787516038",
-      "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/poedagar1418.png?v=1787516038",
       "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/poedagar1418_4.png?v=1787516038",
       "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/poedagar1418_3.png?v=1787516038"
     ],
@@ -211,6 +241,12 @@ export const products = [
     "name": "Poedagar Regent 1413",
     "price": 111,
     "oldPrice": 155,
+    "imageColors": [
+      "Plata / Azul",
+      "Plata / Blanco",
+      "Negro",
+      "Azul / Cuero"
+    ],
     "highlights": [
       "Estilo clásico",
       "Correa cómoda",
@@ -240,6 +276,12 @@ export const products = [
     "price": 119,
     "oldPrice": 159,
     "badge": "Más vendido",
+    "imageColors": [
+      "Plata / Blanco",
+      "Negro y Dorado",
+      "Negro Total",
+      "Plata / Azul"
+    ],
     "highlights": [
       "Bisel octogonal",
       "Esfera grabada",
@@ -269,12 +311,18 @@ export const products = [
     "price": 111,
     "oldPrice": 158,
     "badge": "Nuevo",
+    "imageColors": [
+      "Plata / Azul Celeste",
+      "Plata / Azul",
+      "Negro Total",
+      "Plata / Esfera Negra"
+    ],
     "highlights": [
       "Estilo deportivo",
       "Acabado plata",
       "Manecillas luminosas"
     ],
-    "description": "Carácter dinámico en acero plateado con subesferas decorativas y pulso firme para uso intenso.",
+    "description": "Carácter dinámico con subesferas deportivas y brazalete de acero sólido disponible en varios acabados de color.",
     "images": [
       "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/S17c90462858a493aaa0a9d9c15032125D_jpg_960x960q75_jpg.jpg?v=1762464888",
       "https://cdn.shopify.com/s/files/1/0898/6725/6154/files/S47b8109de95343908103ebbae76234be6_jpg_960x960q75_jpg.jpg?v=1762465021",
@@ -298,6 +346,7 @@ export const products = [
     "price": 112,
     "oldPrice": 155,
     "badge": "Más vendido",
+    "color": "Plata",
     "highlights": [
       "Esfera plateada",
       "Acero inoxidable",
@@ -326,6 +375,7 @@ export const products = [
     "name": "Casio MTP-1381D Clásico",
     "price": 117,
     "oldPrice": 157,
+    "color": "Plata / Esfera Blanca",
     "highlights": [
       "Día y fecha",
       "Esfera clara",
@@ -355,6 +405,7 @@ export const products = [
     "price": 119,
     "oldPrice": 158,
     "badge": "Destacado",
+    "color": "Plata / Esfera Negra",
     "highlights": [
       "Día y fecha",
       "Esfera negra",
@@ -384,6 +435,7 @@ export const products = [
     "price": 114,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Plata / Esfera Verde",
     "highlights": [
       "Esfera verde",
       "100m resistencia",
@@ -412,6 +464,7 @@ export const products = [
     "name": "Casio MTD-145D Esfera Azul",
     "price": 112,
     "oldPrice": 156,
+    "color": "Plata / Esfera Azul",
     "highlights": [
       "Esfera azul",
       "100m resistencia",
@@ -440,6 +493,7 @@ export const products = [
     "name": "Casio MTD-145D Deportivo Negro",
     "price": 114,
     "oldPrice": 152,
+    "color": "Plata / Esfera Negra",
     "highlights": [
       "100m resistencia",
       "Índices luminosos",
@@ -469,6 +523,7 @@ export const products = [
     "price": 117,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Plata Clásico",
     "highlights": [
       "Conexión móvil",
       "Contador de pasos",
@@ -498,6 +553,7 @@ export const products = [
     "price": 111,
     "oldPrice": 154,
     "badge": "Clásico",
+    "color": "Plata / Esfera Dorada",
     "highlights": [
       "Cronómetro",
       "Alarma diaria",
@@ -527,6 +583,7 @@ export const products = [
     "price": 111,
     "oldPrice": 153,
     "badge": "Edición especial",
+    "color": "Blanco / Carbón",
     "highlights": [
       "Carga solar",
       "100m resistencia",
@@ -556,6 +613,7 @@ export const products = [
     "price": 118,
     "oldPrice": 152,
     "badge": "Más vendido",
+    "color": "Dorado",
     "highlights": [
       "Acabado dorado",
       "Alarma y luz",
@@ -585,6 +643,7 @@ export const products = [
     "price": 118,
     "oldPrice": 152,
     "badge": "Destacado",
+    "color": "Dorado y Negro",
     "highlights": [
       "Anti-impactos",
       "200m agua",
@@ -614,6 +673,7 @@ export const products = [
     "price": 116,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Verde Militar",
     "highlights": [
       "200m resistencia",
       "Hora mundial",
@@ -643,6 +703,7 @@ export const products = [
     "price": 119,
     "oldPrice": 157,
     "badge": "Más vendido",
+    "color": "Negro Mate",
     "highlights": [
       "Antigolpes",
       "200m resistencia",
@@ -671,6 +732,7 @@ export const products = [
     "name": "G-Shock GMC-2500D Acero",
     "price": 117,
     "oldPrice": 151,
+    "color": "Plata / Azul Acero",
     "highlights": [
       "Acero integral",
       "200m resistencia",
@@ -700,6 +762,7 @@ export const products = [
     "price": 114,
     "oldPrice": 157,
     "badge": "Edición especial",
+    "color": "Plata Recristalizado",
     "highlights": [
       "Carga solar",
       "Bluetooth",
@@ -728,6 +791,7 @@ export const products = [
     "name": "G-Shock Mudman GDG-B100 Carbón",
     "price": 113,
     "oldPrice": 152,
+    "color": "Negro Carbón",
     "highlights": [
       "Resiste lodo",
       "200m agua",
@@ -756,6 +820,7 @@ export const products = [
     "name": "G-Shock Mudman GDG-B100 Verde",
     "price": 111,
     "oldPrice": 157,
+    "color": "Verde Forestal / Negro",
     "highlights": [
       "Sellado anti-barro",
       "200m agua",
@@ -785,6 +850,7 @@ export const products = [
     "price": 117,
     "oldPrice": 158,
     "badge": "Más vendido",
+    "color": "Negro Mate",
     "highlights": [
       "Formato compacto",
       "Antigolpes",
@@ -814,6 +880,7 @@ export const products = [
     "price": 111,
     "oldPrice": 155,
     "badge": "Premium",
+    "color": "Negro / Detalles Azules",
     "highlights": [
       "Monocasco carbono",
       "Carga solar",
@@ -843,6 +910,7 @@ export const products = [
     "price": 112,
     "oldPrice": 156,
     "badge": "Destacado",
+    "color": "Negro Pavonado / Azul",
     "highlights": [
       "Línea G-Steel",
       "Carga solar",
@@ -872,6 +940,12 @@ export const products = [
     "price": 115,
     "oldPrice": 151,
     "badge": "Más vendido",
+    "imageColors": [
+      "Plata / Esfera Negra",
+      "Plata / Esfera Azul",
+      "Negro Total",
+      "Plata / Esfera Verde"
+    ],
     "highlights": [
       "Cronógrafo activo",
       "Manecillas luminosas",
@@ -879,10 +953,10 @@ export const products = [
     ],
     "description": "Cronógrafo deportivo en acero cepillado con tres subesferas funcionales y marcadores luminiscentes.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S3ef6fb5e1b60497ba4feba38bdb95100n.webp?v=1790710325",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S4124ab141c964a8d8e861c5347771259p.webp?v=1790710325",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S76891468275b4e6fbd4bbf4da35111c4s.webp?v=1790710326",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S03949889683f47208acc4f96aa8ed223a.webp?v=1790710325"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S813956fa50614f2d9268e024d2a1d8c55.webp?v=1790710325",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S6e144acc24484d83b5727860eb867727A.webp?v=1790710325",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S1aa68caf96614c939f1e7e7f72b0492co.webp?v=1790710325",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S739749048f814103bb8710d367308afbn.webp?v=1790710325"
     ],
     "specs": {
       "Marca": "Curren",
@@ -901,6 +975,12 @@ export const products = [
     "price": 117,
     "oldPrice": 151,
     "badge": "Nuevo",
+    "imageColors": [
+      "Plata y Dorado / Verde",
+      "Plata / Esfera Azul",
+      "Plata / Esfera Negra",
+      "Plata y Dorado / Negro"
+    ],
     "highlights": [
       "Caja cuadrada",
       "Números romanos",
@@ -908,10 +988,10 @@ export const products = [
     ],
     "description": "Caja cuadrada de inspiración clásica con numeración romana que proyecta distinción en reuniones formales.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sbbbece9ba39c4f858aa8842fba3bfcc91.webp?v=1790710343",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S1902c2c37f13477cbb8df1377743b7dao.webp?v=1790710343",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S3e45be6e31b04e88921c64393263bbefr.webp?v=1790710343",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sa1b36c8e3b554c36a881fe8059efdaacW.webp?v=1790710343"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sea1cfac05253444ea368c64870351be9y.webp?v=1790710343",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S1b8e8a74f72c4cea99f86085b4964253h.webp?v=1790710343",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Seda8db96b71b4633adfc6fc0cbb9583eJ.webp?v=1790710343",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S54af63ae57194afda5c7b1d764bdc492Q.webp?v=1790710342"
     ],
     "specs": {
       "Marca": "Curren",
@@ -929,6 +1009,12 @@ export const products = [
     "name": "Curren 8427 Cronógrafo Romano",
     "price": 118,
     "oldPrice": 157,
+    "imageColors": [
+      "Plata / Esfera Negra",
+      "Plata y Dorado / Negro",
+      "Plata / Esfera Blanca",
+      "Dorado / Blanco"
+    ],
     "highlights": [
       "Cronógrafo",
       "Índices romanos",
@@ -936,10 +1022,10 @@ export const products = [
     ],
     "description": "Combina la elegancia de los números romanos con la precisión deportiva de un cronógrafo en acero.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S2f10c44da6f4405c8f36508a4ede85b6l_23788b01-858c-4897-9311-89fed266177c.webp?v=1790710331",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S3d2872c335994ca1892f6675b2d20d0cE.webp?v=1790710331",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S21b6238575f74dcc9859d7a319369020t_e0fa9bb2-5138-4075-a089-37e6248b3175.webp?v=1790710331",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S6406fb9bdb2c42709daed782af5db44fW.webp?v=1790710331"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S4e1ad838f4394a3688c73198b55b1d09J.webp?v=1790710331",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sddb2744274424713b3ecd92d13a479010.webp?v=1790710331",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Se047e0549a394aa28d30aefd5850b382z.webp?v=1790710331",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S427249e04dc14c85b8c36a5e1167a4eaz.webp?v=1790710331"
     ],
     "specs": {
       "Marca": "Curren",
@@ -957,6 +1043,12 @@ export const products = [
     "name": "Curren 8491 Deportivo Silicona",
     "price": 117,
     "oldPrice": 159,
+    "imageColors": [
+      "Negro / Verde Militar",
+      "Negro / Correa Gris",
+      "Negro Total",
+      "Plata / Correa Negra"
+    ],
     "highlights": [
       "Correa silicona",
       "Luminiscente",
@@ -964,10 +1056,10 @@ export const products = [
     ],
     "description": "Diseño moderno y cómodo con correa de silicona flexible resistente al sudor y esfera de lectura rápida.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Se428581bffc74ce9a66dda5790ddd7acV.webp?v=1790710329",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S5caf4eaa38684cf18409c4628560e9eep.webp?v=1790710329",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sef8ae3b347e146f2b9aa7e282af8f090T.webp?v=1790710329",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S517d0f8110704dd48feb6d1c8adf9729y.webp?v=1790710329"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Se20016eb9f5f44aeb912504521bb92adD.webp?v=1790710329",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sb42ca1470cbc470bbb9ea50aee84a73b5.webp?v=1790710329",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S44945ee1f1634d7c89197c611e32a1459.webp?v=1790710329",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S7ffccc60f2a843ef88716dee7b1d6629k.webp?v=1790710329"
     ],
     "specs": {
       "Marca": "Curren",
@@ -986,6 +1078,11 @@ export const products = [
     "price": 117,
     "oldPrice": 157,
     "badge": "Destacado",
+    "imageColors": [
+      "Negro / Correa Gris",
+      "Negro / Azul y Gris",
+      "Negro / Cuero Camel"
+    ],
     "highlights": [
       "Caja cuadrada",
       "Cronógrafo",
@@ -993,10 +1090,9 @@ export const products = [
     ],
     "description": "Caja geométrica audaz acompañada de correa de cuero suave y subesferas de cronometraje.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/H0d960904cd464b7c85348fa9f98f87a6G.webp?v=1790710314",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sb589b3bffca74f398a041b2932a46fbb2.webp?v=1790710314",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S51adc594cd004b60894c821975afdcf49.webp?v=1790710314",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/H952363a21374449f9c005cc85cb4c0d90.webp?v=1790710314"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/H0cc30fffef8849649bf0f7ecf57cc59aC.webp?v=1790710314",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Hd21b38797a9d43b2878fe154af3b959cK.webp?v=1790710314",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/He972d8fe766b4c508dc6b8f47962c95aW.webp?v=1790710314"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1015,6 +1111,12 @@ export const products = [
     "price": 111,
     "oldPrice": 159,
     "badge": "Más vendido",
+    "imageColors": [
+      "Negro y Oro Rosa",
+      "Dorado / Negro",
+      "Plata / Esfera Blanca",
+      "Azul y Oro Rosa"
+    ],
     "highlights": [
       "Esfera texturizada",
       "Fechador",
@@ -1022,10 +1124,10 @@ export const products = [
     ],
     "description": "Esfera con relieve arquitectónico, bisel robusto y brazalete metálico de cierre seguro.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sbc54746dc5be4fab967a11c769e0de14Q.webp?v=1790710303",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S9720ed83d4ac4433b0241478463c1251J.webp?v=1790710303",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S0139f49dd6524476a46041f2a178219dA.webp?v=1790710305",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S7fe3df96a9804d05aa6f73571e77ca6ca.webp?v=1790710303"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S9a1808560dca4c90af4fb3b2e80f2ce3L.webp?v=1790710303",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S33d499247f1c4560bba2f3577287b0cf0.webp?v=1790710303",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S6ecfeb85f940401b85937b6cbea644e4b.webp?v=1790710303",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sf88e95eccbdb476ebafa206f949062f8U.webp?v=1790710303"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1043,6 +1145,12 @@ export const products = [
     "name": "Curren 8406 Casual Acero",
     "price": 119,
     "oldPrice": 152,
+    "imageColors": [
+      "Negro Total",
+      "Negro / Esfera Gris",
+      "Plata / Esfera Azul",
+      "Negro y Dorado"
+    ],
     "highlights": [
       "Diseño minimalista",
       "Ultraligero",
@@ -1050,10 +1158,10 @@ export const products = [
     ],
     "description": "Líneas limpias y esfera despejada para quienes prefieren un reloj versátil y fácil de combinar.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Hd3505d7bbbff42029e8bcb2675b8d717T.webp?v=1790710301",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Se3787da04f4c42259ed6dda4b16aefc2B.webp?v=1790710301",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/H3ebf7c0cd3034d0a80f79474d4efcb5dw.webp?v=1790710301",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Ha4f24d4c5ddd4772918c94cee3fbfa62s.webp?v=1790710301"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/H36f426269e7646fd8cffaa6b64edeaaem.webp?v=1790710301",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Hedfbdf5d58fd472ca1ad561b9db20248k.webp?v=1790710301",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Hcf58a73d2e954bb6956116a125fdaa53g.webp?v=1790710301",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/H61ae2ad728274f2492e95ee2d2a301c3I.webp?v=1790710301"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1072,6 +1180,12 @@ export const products = [
     "price": 118,
     "oldPrice": 155,
     "badge": "Nuevo",
+    "imageColors": [
+      "Dorado Total",
+      "Dorado / Negro",
+      "Plata / Esfera Blanca",
+      "Plata / Esfera Azul"
+    ],
     "highlights": [
       "Corte ejecutivo",
       "Fechador",
@@ -1079,10 +1193,10 @@ export const products = [
     ],
     "description": "Acabado pulido espejo con índices luminosos y ventana de calendario para la jornada de oficina.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S87935f087f2d4037ba7d9018e9da1c61T.webp?v=1790864959",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S2ad58424b0364f1787c5375f93d1ac49f.webp?v=1790864959",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S84fed07921b748918ddf3be73fac8b59A.webp?v=1790864960",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S8b86975230c4467e8c74f73524f90f73R.webp?v=1790864959"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sd4033e534348427bba213597d4ac712dY.webp?v=1790864959",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S12319f12ea5f4a35a882e456fa3801b2q.webp?v=1790864959",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S34c960a111bb4ea384c4e5a19289d53cv.webp?v=1790864959",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sc465d6a7b2d443489540f26f98657f77L.webp?v=1790864959"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1100,6 +1214,12 @@ export const products = [
     "name": "Curren 8458 Geométrico Acero",
     "price": 117,
     "oldPrice": 154,
+    "imageColors": [
+      "Plata / Esfera Gris",
+      "Plata y Dorado / Blanco",
+      "Dorado / Negro",
+      "Plata / Esfera Azul"
+    ],
     "highlights": [
       "Caja cuadrada",
       "Brazalete integrado",
@@ -1107,10 +1227,10 @@ export const products = [
     ],
     "description": "Proporciones cuadradas contemporáneas con brazalete integrado que estiliza la muñeca.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S1ca05b966f274dd4a47b26dc3ae4b653U.webp?v=1790864955",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S3b393b8a67654cd78a29502e313c79cdQ.webp?v=1790864955",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sbead2c756ac041f8ab2b3144f823301bV.webp?v=1790864955",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sd24d0f8181584074886c4f4f7f5f6b83v.webp?v=1790864955"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S90597346445b4b6183c78ed59d39349bP.webp?v=1790864955",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S19ae990bfed2477a8817af0f15640843S.webp?v=1790864955",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S619bba687b50493eac513635375de020P.webp?v=1790864955",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sb96177056e684f9a8e98f1aa71a120d5U.webp?v=1790864955"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1128,6 +1248,12 @@ export const products = [
     "name": "Curren 8488 Cronógrafo Auto Date",
     "price": 116,
     "oldPrice": 151,
+    "imageColors": [
+      "Negro / Esfera Gris",
+      "Dorado / Azul y Blanco",
+      "Dorado / Verde",
+      "Negro Total"
+    ],
     "highlights": [
       "Cronógrafo",
       "Calendario automático",
@@ -1135,10 +1261,10 @@ export const products = [
     ],
     "description": "Estética automovilística con subesferas contrastadas, fechador automático y correa ergonómica.",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S129a4fa44ce746c5a1bf7afc3062c924T.webp?v=1790864903",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sa73badb0e7ef4cf0a97e53798a12f401Y.webp?v=1790864903",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S9718156b608644758f2a268f0180411b3.webp?v=1790864903",
-      "https://cdn.shopify.com/s/files/1/0304/3821/files/S07d146570ea048679f68c127d7f7e8d8x.webp?v=1790864903"
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sd52098663eba4f69b33cd17a6f6ae9b7d.webp?v=1790864903",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sdd9d7775ab8a4115bac207b873c2cc523.webp?v=1790864903",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/Sf835c89a69cd469fb6216db1f4ab5888N.webp?v=1790864903",
+      "https://cdn.shopify.com/s/files/1/0304/3821/files/S6192bf37a64d44deac0d52ab616b8c87E.webp?v=1790864903"
     ],
     "specs": {
       "Marca": "Curren",
@@ -1157,6 +1283,7 @@ export const products = [
     "price": 116,
     "oldPrice": 151,
     "badge": "Edición especial",
+    "color": "Oro Rosa / Marrón Degradado",
     "highlights": [
       "Movimiento automático",
       "Esfera degradada",
@@ -1186,6 +1313,7 @@ export const products = [
     "price": 111,
     "oldPrice": 159,
     "badge": "Destacado",
+    "color": "Plata / Azul Acero",
     "highlights": [
       "Automático 41h",
       "Inspiración años 60",
@@ -1215,6 +1343,7 @@ export const products = [
     "price": 117,
     "oldPrice": 155,
     "badge": "Edición especial",
+    "color": "Plata / Dorado Aniversario",
     "highlights": [
       "Edición 145 años",
       "100m resistencia",
@@ -1244,6 +1373,7 @@ export const products = [
     "price": 111,
     "oldPrice": 153,
     "badge": "Premium",
+    "color": "Dorado / Cuero Marrón",
     "highlights": [
       "Función GMT",
       "Automático japonés",
@@ -1272,6 +1402,7 @@ export const products = [
     "name": "Seiko Essentials Aniversario HGK003P",
     "price": 111,
     "oldPrice": 156,
+    "color": "Dorado / Blanco y Negro",
     "highlights": [
       "Cristal zafiro",
       "Diseño de vestir",
@@ -1301,6 +1432,7 @@ export const products = [
     "price": 117,
     "oldPrice": 154,
     "badge": "Más vendido",
+    "color": "Plata / Verde Jardín",
     "highlights": [
       "Corazón abierto",
       "Cristal zafiro curvo",
@@ -1330,6 +1462,7 @@ export const products = [
     "price": 113,
     "oldPrice": 151,
     "badge": "Más vendido",
+    "color": "Plata / Azul Marino",
     "highlights": [
       "Automático día/fecha",
       "100m resistencia",
@@ -1359,6 +1492,7 @@ export const products = [
     "price": 112,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Plata / Turquesa Marino",
     "highlights": [
       "Buceo 200m",
       "LumiBrite intenso",
@@ -1387,6 +1521,7 @@ export const products = [
     "name": "Seiko Presage Style 60s SRPL73J",
     "price": 114,
     "oldPrice": 158,
+    "color": "Plata / Champán",
     "highlights": [
       "39.5 mm",
       "Reserva 41 horas",
@@ -1416,6 +1551,7 @@ export const products = [
     "price": 119,
     "oldPrice": 153,
     "badge": "Destacado",
+    "color": "Plata / Negro Diver",
     "highlights": [
       "Cristal zafiro",
       "Bisel cerámico",
@@ -1445,6 +1581,7 @@ export const products = [
     "price": 112,
     "oldPrice": 157,
     "badge": "Nuevo",
+    "color": "Titanio / Champán Salmón",
     "highlights": [
       "Super Titanium",
       "Cristal zafiro",
@@ -1473,6 +1610,7 @@ export const products = [
     "name": "Citizen Automático NH9138 Open Heart",
     "price": 111,
     "oldPrice": 151,
+    "color": "Dorado / Blanco",
     "highlights": [
       "Ventana Open Heart",
       "Cristal zafiro",
@@ -1502,6 +1640,7 @@ export const products = [
     "price": 112,
     "oldPrice": 158,
     "badge": "Más vendido",
+    "color": "Plata / Esfera Negra",
     "highlights": [
       "Cronógrafo",
       "Taquímetro",
@@ -1531,6 +1670,7 @@ export const products = [
     "price": 114,
     "oldPrice": 152,
     "badge": "Más vendido",
+    "color": "Plata / Azul Marino",
     "highlights": [
       "Cristal zafiro",
       "Automático",
@@ -1559,6 +1699,7 @@ export const products = [
     "name": "Citizen Eco-Drive AW1641 Negro",
     "price": 112,
     "oldPrice": 154,
+    "color": "Plata / Esfera Negra",
     "highlights": [
       "Carga con luz",
       "Sin cambio de pila",
@@ -1588,6 +1729,7 @@ export const products = [
     "price": 119,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Plata / Esfera Verde",
     "highlights": [
       "Eco-Drive Solar",
       "Esfera verde",
@@ -1617,6 +1759,7 @@ export const products = [
     "price": 116,
     "oldPrice": 151,
     "badge": "Destacado",
+    "color": "Plata / Azul Deportivo",
     "highlights": [
       "Carga solar",
       "Cronógrafo 60 min",
@@ -1645,6 +1788,7 @@ export const products = [
     "name": "Citizen Eco-Drive AT2566 Negro",
     "price": 116,
     "oldPrice": 155,
+    "color": "Plata / Negro",
     "highlights": [
       "Eco-Drive",
       "100m resistencia",
@@ -1674,6 +1818,7 @@ export const products = [
     "price": 114,
     "oldPrice": 157,
     "badge": "Edición especial",
+    "color": "Oro Rosa / Rojo Vino",
     "highlights": [
       "Cristal zafiro",
       "Automático",
@@ -1703,6 +1848,7 @@ export const products = [
     "price": 119,
     "oldPrice": 159,
     "badge": "Destacado",
+    "color": "Plata / Azul Turquesa",
     "highlights": [
       "Azul turquesa",
       "Cristal zafiro",
@@ -1732,6 +1878,7 @@ export const products = [
     "price": 111,
     "oldPrice": 158,
     "badge": "Destacado",
+    "color": "Plata / Marrón Cálido",
     "highlights": [
       "Fase Sol y Luna",
       "Cristal zafiro",
@@ -1761,6 +1908,7 @@ export const products = [
     "price": 111,
     "oldPrice": 151,
     "badge": "Edición especial",
+    "color": "Plata / Azul Profundo",
     "highlights": [
       "Edición limitada",
       "Cristal zafiro",
@@ -1790,6 +1938,7 @@ export const products = [
     "price": 116,
     "oldPrice": 152,
     "badge": "Más vendido",
+    "color": "Plata / Gris Pizarra",
     "highlights": [
       "Buceo 200m",
       "Cristal zafiro",
@@ -1819,6 +1968,7 @@ export const products = [
     "price": 119,
     "oldPrice": 159,
     "badge": "Más vendido",
+    "color": "Plata / Azul Marino",
     "highlights": [
       "Sol y Luna",
       "Indicador de día",
@@ -1848,6 +1998,7 @@ export const products = [
     "price": 116,
     "oldPrice": 152,
     "badge": "Nuevo",
+    "color": "Plata / Verde Esmeralda",
     "highlights": [
       "Esfera verde",
       "Sol y Luna",
@@ -1876,6 +2027,7 @@ export const products = [
     "name": "Orient Stretto Date Blanco Clásico",
     "price": 119,
     "oldPrice": 155,
+    "color": "Plata / Blanco Marfil",
     "highlights": [
       "Esfera blanca",
       "Cristal zafiro",
@@ -1905,6 +2057,7 @@ export const products = [
     "price": 116,
     "oldPrice": 154,
     "badge": "Edición especial",
+    "color": "Plata / Cobre Salmón",
     "highlights": [
       "Esfera cobre",
       "200m resistencia",
@@ -1933,6 +2086,7 @@ export const products = [
     "name": "Orient Mako Sport Azul 200M",
     "price": 112,
     "oldPrice": 155,
+    "color": "Plata / Azul Oceánico",
     "highlights": [
       "40 mm compacto",
       "Cristal zafiro",
@@ -1962,6 +2116,7 @@ export const products = [
     "price": 111,
     "oldPrice": 158,
     "badge": "Premium",
+    "color": "Plata / Negro Clásico",
     "highlights": [
       "Reserva de marcha",
       "Buceo ISO 200m",
@@ -1991,6 +2146,7 @@ export const products = [
     "price": 111,
     "oldPrice": 153,
     "badge": "Premium",
+    "color": "Plata / Azul Grisáceo",
     "highlights": [
       "Open Heart",
       "Reserva 50h",
@@ -2019,6 +2175,7 @@ export const products = [
     "name": "Fossil Pearson FS6223 Clásico",
     "price": 116,
     "oldPrice": 153,
+    "color": "Plata / Cuero Marrón",
     "highlights": [
       "Cuero genuino",
       "Diseño limpio",
@@ -2048,6 +2205,7 @@ export const products = [
     "price": 113,
     "oldPrice": 159,
     "badge": "Nuevo",
+    "color": "Plata / Esfera Oscura",
     "highlights": [
       "Acero inoxidable",
       "Esfera sobria",
@@ -2077,6 +2235,7 @@ export const products = [
     "price": 114,
     "oldPrice": 159,
     "badge": "Más vendido",
+    "color": "Plata / Cuero Marrón",
     "highlights": [
       "Esfera esqueleto",
       "Automático",
@@ -2106,6 +2265,7 @@ export const products = [
     "price": 117,
     "oldPrice": 156,
     "badge": "Destacado",
+    "color": "Plata / Esqueleto Negro",
     "highlights": [
       "Maquinaria a la vista",
       "Automático",
@@ -2134,6 +2294,7 @@ export const products = [
     "name": "Fossil Townsman ME3293 Dorado",
     "price": 111,
     "oldPrice": 151,
+    "color": "Dorado / Esqueleto",
     "highlights": [
       "Automático",
       "Acabado cálido",
@@ -2163,6 +2324,7 @@ export const products = [
     "price": 116,
     "oldPrice": 156,
     "badge": "Más vendido",
+    "color": "Acero Oscuro / Negro",
     "highlights": [
       "Bisel moleteado",
       "Cronógrafo",
@@ -2191,6 +2353,7 @@ export const products = [
     "name": "Fossil Campbell FS6217 Multifunción",
     "price": 116,
     "oldPrice": 156,
+    "color": "Plata / Esfera Azul",
     "highlights": [
       "Día y fecha",
       "24 horas",
@@ -2220,6 +2383,7 @@ export const products = [
     "price": 115,
     "oldPrice": 157,
     "badge": "Nuevo",
+    "color": "Plata y Dorado",
     "highlights": [
       "Multifunción",
       "Índices aplicados",
@@ -2249,6 +2413,7 @@ export const products = [
     "price": 112,
     "oldPrice": 154,
     "badge": "Destacado",
+    "color": "Dorado / Esfera Crema",
     "highlights": [
       "Caja octogonal",
       "Estilo joya",
@@ -2278,6 +2443,7 @@ export const products = [
     "price": 119,
     "oldPrice": 157,
     "badge": "Más vendido",
+    "color": "Plata / Esfera Blanca",
     "highlights": [
       "Caja rectangular",
       "Números romanos",
@@ -2307,6 +2473,7 @@ export const products = [
     "price": 115,
     "oldPrice": 151,
     "badge": "Destacado",
+    "color": "Plata y Dorado",
     "highlights": [
       "Diamantes reales",
       "Acabado bicolor",
@@ -2335,6 +2502,7 @@ export const products = [
     "name": "Bulova Classic Sutton 96M166",
     "price": 114,
     "oldPrice": 156,
+    "color": "Plata",
     "highlights": [
       "Línea Sutton",
       "Acero pulido",
@@ -2364,6 +2532,7 @@ export const products = [
     "price": 115,
     "oldPrice": 152,
     "badge": "Más vendido",
+    "color": "Oro Rosa / Azul Marino",
     "highlights": [
       "Automático",
       "200m resistencia",
@@ -2393,6 +2562,7 @@ export const products = [
     "price": 114,
     "oldPrice": 153,
     "badge": "Edición especial",
+    "color": "Plata / Azul Shelby",
     "highlights": [
       "Alta frecuencia 262kHz",
       "Cronógrafo",
@@ -2421,6 +2591,7 @@ export const products = [
     "name": "Bulova Classic Surveyor 97L206",
     "price": 112,
     "oldPrice": 159,
+    "color": "Dorado",
     "highlights": [
       "Tono dorado",
       "Esfera luminosa",
@@ -2450,6 +2621,7 @@ export const products = [
     "price": 117,
     "oldPrice": 153,
     "badge": "Nuevo",
+    "color": "Negro / Turquesa Miami",
     "highlights": [
       "Edición especial",
       "100m resistencia",
@@ -2479,6 +2651,7 @@ export const products = [
     "price": 119,
     "oldPrice": 155,
     "badge": "Más vendido",
+    "color": "Dorado / Esfera Verde",
     "highlights": [
       "Segundero continuo",
       "Cristal zafiro",
@@ -2508,6 +2681,7 @@ export const products = [
     "price": 118,
     "oldPrice": 158,
     "badge": "Destacado",
+    "color": "Plata / Esfera Azul",
     "highlights": [
       "Precisionist 262kHz",
       "Cristal zafiro",
@@ -2536,6 +2710,7 @@ export const products = [
     "name": "Bulova Marine Star Heritage 98B451",
     "price": 117,
     "oldPrice": 154,
+    "color": "Plata / Azul y Naranja",
     "highlights": [
       "Herencia años 70",
       "200m resistencia",
@@ -2565,6 +2740,7 @@ export const products = [
     "price": 118,
     "oldPrice": 159,
     "badge": "Edición especial",
+    "color": "Plata / Cuero Negro",
     "highlights": [
       "Colección Sinatra",
       "Cristal zafiro",
@@ -2602,6 +2778,21 @@ export function getOptimizedImageUrl(url, width = 800) {
   }
   if (url.includes('commons.wikimedia.org')) {
     return url.replace(/width=\d+/, `width=${width <= 400 ? 480 : 960}`)
+  }
+  return url
+}
+
+export function getWhatsAppPreviewImageUrl(url, origin = '') {
+  if (!url) return origin ? `${origin}/og-banner.jpg` : '/og-banner.jpg'
+  if (url.startsWith('/')) {
+    return origin ? `${origin}${url}` : url
+  }
+  if (url.includes('res.cloudinary.com') && url.includes('/upload/')) {
+    return url.replace('/upload/', '/upload/f_jpg,q_auto,w_720/')
+  }
+  if (url.includes('cdn.shopify.com')) {
+    const sep = url.includes('?') ? '&' : '?'
+    return `${url}${sep}format=jpg&width=720`
   }
   return url
 }
